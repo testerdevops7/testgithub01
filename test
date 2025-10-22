@@ -1,0 +1,5 @@
+ String[] questions = {
+            "What is the output of: System.out.println(2 + 3 * 4)?",
+            "Which keyword is used to inherit a class in Java?",
+            "Which of these is not a primitive data type?"
+        };
